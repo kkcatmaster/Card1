@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birthday Card</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        min-height: 100vh;
+        margin: 0;
+        overflow-x: hidden;
+        background: #acced2
+          url("https://i.pinimg.com/1200x/c7/c8/5d/c7c85d4518e92d05a39f9e3f23edb558.jpg")
+          center / cover no-repeat fixed;
+      }
+
+      .birthday-card {
+        position: relative;
+        width: 46vw;
+        max-width: 415px;
+        aspect-ratio: 415 / 515;
+        margin: 60px auto;
+        perspective: 1600px;
+        transition: transform 0.8s ease-in-out;
+      }
+
+      .birthday-card.open {
+        transform: translateX(50%);
+      }
+
+      .page {
+        position: absolute;
+        inset: 0;
+        cursor: pointer;
+        transform-origin: left center;
+        transform-style: preserve-3d;
+        transition:
+          transform 0.8s ease-in-out,
+          z-index 0s 0.4s;
+      }
+
+      .page.flipped {
+        transform: rotateY(-180deg);
+      }
+      .page.last {
+        z-index: 0;
+        cursor: default;
+      }
+
+      .face {
+        position: absolute;
+        inset: 0;
+        box-sizing: border-box;
+        border: 10px solid #1c2a2e;
+        background-color: #191919;
+        overflow-y: auto;
+        container-type: inline-size;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        box-shadow:
+          inset 10px 0 15px rgba(0, 0, 0, 0.1),
+          2px 4px 10px rgba(0, 0, 0, 0.25);
+      }
+
+      .face.back {
+        transform: rotateY(180deg);
+      }
+
+      .face > p {
+        width: 85%;
+        margin: 10% auto;
+        font-family: "Playfair Display", serif;
+        font-size: 4.6cqw;
+        line-height: 1.5;
+        color: #ded9d9;
+      }
+
+      .face.picture {
+        overflow: hidden;
+      }
+
+      .face.picture img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="birthday-card">
+      <!-- PAGE 1: cover (front) + artwork (back) -->
+      <div class="page">
+        <div class="face front picture">
+          <img
+            src="https://i.pinimg.com/736x/bf/4c/4f/bf4c4faa7bf59cf59b7e08aa94776d0d.jpg"
+            alt="Card outer cover"
+          />
+        </div>
+        <div class="face back picture">
+          <img
+            src="https://cdn.discordapp.com/attachments/1456147883316347014/1583259091206144203/Untitled43_20261218120240.png?ex=6b2f9fae&is=6b2e4e2e&hm=7a0fba2fdfaf60560240b267072e9ac90c2866ab59d42751dcf44fa9396da277"
+            alt="Card inner artwork"
+          />
+        </div>
+      </div>
+
+      <!-- PAGE 2 -->
+      <div class="page">
+        <div class="face front">
+          <p>
+            to my dear dear Night, happy happy birthday. holy shit ur 17??? lol
+            imagine being 17. like u were literally just 16 yesterday then what
+            happened?
+          </p>
+          <p>
+            can’t believe we’ve actually known each other for a year now. i used
+            to think back when we’ve known each other for 2 months where it felt
+            like we’ve know each other for years. well now it’s actually been a
+            year.
+          </p>
+          <p>
+            first time i greeted you happy birthday we weren’t that much close,
+            it’s actually crazy u told ur bday to ppl whom u just met 2 days
+            ago. well it’s good cuz then i got to know ur bday where u didn’t
+            even know it, loser
+          </p>
+          <p>
+            id really like to keep this short because it’s a bday message, not a
+            year anniversary letter. if i did write one it would be a book tbh.
+          </p>
+        </div>
+        <div class="face back">
+          <p>
+            i wouldn’t say ‘i know’ but i would say i think; i think that you’ve
+            probably been through lots of lots of things whether it be good or
+            bad. though the latter could be more prominent haha.
+          </p>
+          <p>
+            now that today you’re turning 17, you’ve been strong those whole
+            time ur life wanted to put you down. since ur here, alive,
+            breathing, that means you’ve fought well, right? right? and im
+            really really proud of you.
+          </p>
+        </div>
+      </div>
+
+      <!-- PAGE 3 (copy this whole block to add more pages) -->
+      <div class="page">
+        <div class="face front">
+          <p>
+            this might sound repetitive but, even if u think i don’t/can’t
+            understand you, that’s fine. i know that’s part of loving someone,
+            but you don’t really need to force such. maybe, if u let urself be
+            free and slowly, little by little, tell small things about yourself,
+            or your little or big problems. even if ur confusing and difficult,
+            then i will do my best to comprehend every possibilities of what you
+            could be. write page 3 here
+          </p>
+          <p>
+            but tbh you’re not someone bad, rude, or a bitch. you could be
+            scared, overwhelmed, and anxious. that’s why patience is the key.
+            but yk what could possibly make that a little bit better? stop
+            hiding behind that wall! >;) you could take a little peak, and ill
+            always be happily waiting on the other side. holy shit why am i such
+            a good writer…
+          </p>
+          <p>
+            ok anyways, if all of these feels too much and kinda feels like ur
+            jumping off a cliff, you don’t have to force urself to do it, just
+            ponder it. still it could be scary to be alone with your thoughts
+            but you have to fight it. do it scared, do it anxious, maybe it
+            wouldn’t be as bad as you thought it would be? right? right?
+          </p>
+        </div>
+        <div class="face back">
+          <p>
+            you still have a lot of chances through your life, just stop
+            overthinking the future because the future doesn’t happen unless you
+            do something on the present. butterfly effect type shi. i really
+            really just want the best for you, and i would do anything, like
+            literally anything for you if you let me. i want to be by ur side
+            whether things gets worse or better, because no matter what this
+            love will never go away >_^
+          </p>
+        </div>
+      </div>
+
+      <!-- PAGE 4 -->
+      <div class="page">
+        <div class="face front">
+          <p>
+            you don’t know how much u mean to me, like ur literally my
+            motivation to get rich so i can have you and take care of you for
+            the rest of my life. that’s literally how i got myself to study for
+            my exams, and self pity too but, yeah. ive even imagined us meeting
+            up somewhere in the future (yes im crazy) and then you would live at
+            my house or apartment or wtv then yes that yes ahaha
+          </p>
+          <p>
+            yk i only ever give long ass letters to people who’s really really
+            special to me. ur the 2nd person ive given long letters to, and the
+            1st digital. i gave my dad a long letter some years ago,
+            handwritten. but this one definitely longer lol. if u agreed to me
+            sending you gifts you would’ve had a handwritten one too. but this
+            ones kinda special, cuz the idea of a digital card just came up to
+            my head on a random day and didn’t know u could actually make one.
+            so thats why making this is really fun and cute haha
+          </p>
+        </div>
+        <div class="face back">
+          <p>
+            i really wish i could give u more gifts and some handmade ones too,
+            because ur so special to me like sososososososos special that it
+            hurts me that u won’t be getting any physical gifts. like i would
+            loveee to do it every year. just imagine if i can visit u, every
+            year your room would probably full of random shits i gave u lol and
+            if u throw them away ill burn ur house 😠
+          </p>
+          <p>
+            just remember, no matter how long i have to wait for you to break
+            that bear wall you’ve put up, a wall thats so high and dense, ill be
+            patient until you open the hidden door i cannot find, and once u do,
+            ill love you even more than how i love u more than now ><
+          </p>
+        </div>
+      </div>
+
+      <!-- LAST PAGE: does not flip -->
+      <div class="page last">
+        <div class="face front">
+          <p>
+            to the person i love sosososososo much, the only person ive become
+            so obsessed and crazy for, the only person ill love unconditionally,
+            do anything for, kill for, the only person im comfortable calling me
+            a bitch, the only Bear, Night, Qusay in my life.
+          </p>
+          <p>
+            Happy 17th Birthday, may you stay healthy, breathing, funny, cute,
+            adorable, kind, my bitch, good at everything, creative, and short.
+            May the life ahead you treat you well, give you warmth, peace and
+            happiness. I’ll be here cherishing your existence and will give you
+            all my love as long as I breathe. I like you from the top and bottom
+            of Burj Khalifa, and I love you as large as The Hercules Corona
+            Borealis Great Wall. No matter what, you will always be my bitch
+            cutiepie femboy bear.
+          </p>
+          <p>Keep fighting, I love u bitch.</p>
+          <p>Sai, the tallest among all.</p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const card = document.querySelector(".birthday-card");
+      const pages = [...card.querySelectorAll(".page:not(.last)")];
+
+      function restack() {
+        pages.forEach((page, i) => {
+          page.style.zIndex = page.classList.contains("flipped")
+            ? i + 1
+            : pages.length - i;
+        });
+        card.classList.toggle("open", pages[0].classList.contains("flipped"));
+      }
+
+      pages.forEach((page) =>
+        page.addEventListener("click", () => {
+          page.classList.toggle("flipped");
+          restack();
+        }),
+      );
+
+      restack();
+    </script>
+  </body>
+</html>
